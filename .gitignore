@@ -1,0 +1,24 @@
+# Arquivos de simulação Icarus Verilog
+*.vvp
+*.vcd
+*.vvp~
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Backups
+*~
+*.bak
+
+# Diretórios de output
+outputs/
+test_outputs/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
